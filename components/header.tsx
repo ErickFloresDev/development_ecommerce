@@ -35,6 +35,7 @@ export function Header() {
           </Link>
 
           {/* Desktop Menu */}
+          {/* 
           <nav className="hidden md:flex items-center gap-8">
             <Link href="/" className="text-sm hover:text-muted-foreground transition">
               Inicio
@@ -55,6 +56,7 @@ export function Header() {
               Niños
             </Link>
           </nav>
+           */}
 
           {/* Right Actions */}
           <div className="flex items-center gap-4 sm:gap-4">
@@ -70,13 +72,14 @@ export function Header() {
               )}
             </Link>
 
-            {/* Mobile Menu Button */}
+            {/* Mobile Menu Button 
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
               className="md:hidden p-1.5 sm:p-2 hover:bg-muted rounded-lg transition"
             >
               {isMenuOpen ? <X size={22} className="sm:w-5 sm:h-5" /> : <Menu size={22} className="sm:w-5 sm:h-5" />}
             </button>
+            */}
           </div>
         </div>
 
